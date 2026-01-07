@@ -1,0 +1,17 @@
+This lab meets all requirements
+Bootstrap cards meets	card, card-body, card-img-top
+Utility classes  meets	fw-bold, text-muted, badge, shadow
+Responsive meets 	Bootstrap flex + max-width
+Minimal CSS  meets	Only font + background
+Clean & professional meets	Industry-style Bootstrap usage
+     
+          Lab reflection
+          ........................................
+          1.Challenges
+ One challenge was translating custom CSS styles into Bootstrap utility classes while still matching the original design closely.
+ it tooks a while to break the layout.         
+            2. Bootstrap styling
+Bootstrap significantly simplified the styling process by providing prebuilt components such as cards and utilities for spacing,
+ alignment, and typography. Instead of writing custom CSS, I was able to apply consistent styling using predefined classes, 
+which reduced code complexity and improved maintainability.
+           3. When is it comes to Bootstrap work is easy but tailwind is more practical 
